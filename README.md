@@ -66,3 +66,4 @@ Yes, optical glow applies to text, shape, and adjustment layers inside the suppo
 Maxon and Red Giant are trademarks of Maxon Computer GmbH. Vfx Suite is a commercial plugin collection, and feature availability depends on your host application and license.
 
 <!-- m:a38b54025b -->
+
